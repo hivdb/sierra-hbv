@@ -1,0 +1,4951 @@
+{
+  "data": {
+    "sequenceReadsAnalysis": [
+      {
+        "name": "test",
+        "strain": {
+          "name": "HBV",
+          "display": "Hepatitis B"
+        },
+        "cutoffSuggestionLooserLimit": null,
+        "cutoffSuggestionStricterLimit": null,
+        "validationResults": [
+          {
+            "level": "SEVERE_WARNING",
+            "message": "341 positions were not sequenced or aligned: RT 1-179, 181-203, 205-249, 251-344. Of them, 7 are at drug-resistance positions: RT 80, 169, 173, 181, 184, 202, 236."
+          },
+          {
+            "level": "SEVERE_WARNING",
+            "message": "The nuecleotide mixture rate of this sequence at current threshold set is too high (44.4%) and may result in sequence artifacts. Consider choosing a higher mutation detection threshold or a lower nucleotide mixture threshold."
+          },
+          {
+            "level": "WARNING",
+            "message": "There is one stop codon in RT: M250*."
+          }
+        ],
+        "actualMinPrevalence": 0.03,
+        "minPrevalence": 0.0,
+        "minCodonReads": 1,
+        "minPositionReads": 1,
+        "availableGenes": [
+          {
+            "name": "RT"
+          }
+        ],
+        "allGeneSequenceReads": [
+          {
+            "gene": {
+              "name": "RT"
+            },
+            "firstAA": 180,
+            "lastAA": 250,
+            "allPositionCodonReads": [
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "position": 180,
+                "totalReads": 1000,
+                "codonReads": [
+                  {
+                    "codon": "CTG",
+                    "reads": 600,
+                    "refAminoAcid": "L",
+                    "aminoAcid": "L",
+                    "proportion": 0.6,
+                    "codonPercent": 0.0,
+                    "aaPercent": 0.9611149010817659,
+                    "isReference": true,
+                    "isDRM": false,
+                    "isUnusual": false,
+                    "isApobecMutation": false,
+                    "isApobecDRM": false
+                  },
+                  {
+                    "codon": "ATG",
+                    "reads": 400,
+                    "refAminoAcid": "L",
+                    "aminoAcid": "M",
+                    "proportion": 0.4,
+                    "codonPercent": 0.0,
+                    "aaPercent": 0.037813078647305334,
+                    "isReference": false,
+                    "isDRM": true,
+                    "isUnusual": false,
+                    "isApobecMutation": false,
+                    "isApobecDRM": false
+                  }
+                ]
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "position": 204,
+                "totalReads": 1000,
+                "codonReads": [
+                  {
+                    "codon": "ATG",
+                    "reads": 500,
+                    "refAminoAcid": "M",
+                    "aminoAcid": "M",
+                    "proportion": 0.5,
+                    "codonPercent": 0.0,
+                    "aaPercent": 0.942110905369847,
+                    "isReference": true,
+                    "isDRM": false,
+                    "isUnusual": false,
+                    "isApobecMutation": false,
+                    "isApobecDRM": false
+                  },
+                  {
+                    "codon": "GTG",
+                    "reads": 500,
+                    "refAminoAcid": "M",
+                    "aminoAcid": "V",
+                    "proportion": 0.5,
+                    "codonPercent": 0.0,
+                    "aaPercent": 0.02758015787934899,
+                    "isReference": false,
+                    "isDRM": true,
+                    "isUnusual": false,
+                    "isApobecMutation": false,
+                    "isApobecDRM": false
+                  }
+                ]
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "position": 250,
+                "totalReads": 1000,
+                "codonReads": [
+                  {
+                    "codon": "ATG",
+                    "reads": 970,
+                    "refAminoAcid": "M",
+                    "aminoAcid": "M",
+                    "proportion": 0.97,
+                    "codonPercent": 0.0,
+                    "aaPercent": 0.9978559594581424,
+                    "isReference": true,
+                    "isDRM": false,
+                    "isUnusual": false,
+                    "isApobecMutation": false,
+                    "isApobecDRM": false
+                  },
+                  {
+                    "codon": "TAG",
+                    "reads": 30,
+                    "refAminoAcid": "M",
+                    "aminoAcid": "*",
+                    "proportion": 0.03,
+                    "codonPercent": 0.0,
+                    "aaPercent": 0.0,
+                    "isReference": false,
+                    "isDRM": false,
+                    "isUnusual": true,
+                    "isApobecMutation": false,
+                    "isApobecDRM": false
+                  }
+                ]
+              }
+            ],
+            "internalJsonAllPositionCodonReads": "[{\"position\":180,\"totalReads\":1000,\"codonReads\":[{\"codon\":\"CTG\",\"reads\":600,\"refAminoAcid\":\"L\",\"aminoAcid\":\"L\",\"proportion\":0.6,\"aaPercent\":0.9611149010817659,\"codonPercent\":0.0,\"isApobecMutation\":false,\"isApobecDRM\":false,\"isUnusual\":false,\"isDRM\":false},{\"codon\":\"ATG\",\"reads\":400,\"refAminoAcid\":\"L\",\"aminoAcid\":\"M\",\"proportion\":0.4,\"aaPercent\":0.037813078647305334,\"codonPercent\":0.0,\"isApobecMutation\":false,\"isApobecDRM\":false,\"isUnusual\":false,\"isDRM\":true}]},{\"position\":204,\"totalReads\":1000,\"codonReads\":[{\"codon\":\"ATG\",\"reads\":500,\"refAminoAcid\":\"M\",\"aminoAcid\":\"M\",\"proportion\":0.5,\"aaPercent\":0.942110905369847,\"codonPercent\":0.0,\"isApobecMutation\":false,\"isApobecDRM\":false,\"isUnusual\":false,\"isDRM\":false},{\"codon\":\"GTG\",\"reads\":500,\"refAminoAcid\":\"M\",\"aminoAcid\":\"V\",\"proportion\":0.5,\"aaPercent\":0.02758015787934899,\"codonPercent\":0.0,\"isApobecMutation\":false,\"isApobecDRM\":false,\"isUnusual\":false,\"isDRM\":true}]},{\"position\":250,\"totalReads\":1000,\"codonReads\":[{\"codon\":\"ATG\",\"reads\":970,\"refAminoAcid\":\"M\",\"aminoAcid\":\"M\",\"proportion\":0.97,\"aaPercent\":0.9978559594581424,\"codonPercent\":0.0,\"isApobecMutation\":false,\"isApobecDRM\":false,\"isUnusual\":false,\"isDRM\":false},{\"codon\":\"TAG\",\"reads\":30,\"refAminoAcid\":\"M\",\"aminoAcid\":\"*\",\"proportion\":0.03,\"aaPercent\":0.0,\"codonPercent\":0.0,\"isApobecMutation\":false,\"isApobecDRM\":false,\"isUnusual\":true,\"isDRM\":false}]}]",
+            "size": 70,
+            "numPositions": 3,
+            "readDepthStats": {
+              "mean": 1000.0,
+              "standardDeviation": 0.0,
+              "min": 1000.0,
+              "max": 1000.0,
+              "n": 3.0,
+              "sum": 3000.0,
+              "values": [
+                1000.0,
+                1000.0,
+                1000.0
+              ],
+              "percentile": 1000.0
+            },
+            "alignedNAs": "MTG.....................................................................RTG.......................................................................................................................................WWG",
+            "alignedAAs": "MXXXXXXXXXXXXXXXXXXXXXXXVXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+            "mutations": [
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 180,
+                "displayAAs": "LM",
+                "AAs": "LM",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "L",
+                  "M"
+                ],
+                "AAChars": [
+                  "L",
+                  "M"
+                ],
+                "triplet": "MTG",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Major"
+                ],
+                "primaryType": "Major",
+                "comments": [
+                  {
+                    "name": "RT180MIFYR",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Major",
+                    "text": "L180MI are 3TC-selected mutations that usually occurs in combination with M204VI. The combination causes high-level resistance to 3TC/FTC and low-level reduced susceptibility to ETV. However, this combination of DRMs greatly increases the risk of emergent high-level ETV resistance. Other less common mutations at this position include L180FYR.",
+                    "triggeredAAs": "M",
+                    "boundMutation": {
+                      "text": "L180M"
+                    },
+                    "highlightText": [
+                      "L180M"
+                    ]
+                  }
+                ],
+                "text": "L180LM",
+                "shortText": "L180LM",
+                "totalReads": 1000,
+                "allAAReads": [
+                  {
+                    "aminoAcid": "L",
+                    "percent": 60.0,
+                    "numReads": 600
+                  },
+                  {
+                    "aminoAcid": "M",
+                    "percent": 40.0,
+                    "numReads": 400
+                  }
+                ]
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 181,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "A181X",
+                "shortText": "A181X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "Q",
+                "consensus": "Q",
+                "position": 182,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "Q182X",
+                "shortText": "Q182X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "F",
+                "consensus": "F",
+                "position": 183,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "F183X",
+                "shortText": "F183X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "T",
+                "consensus": "T",
+                "position": 184,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "T184X",
+                "shortText": "T184X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 185,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S185X",
+                "shortText": "S185X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 186,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "A186X",
+                "shortText": "A186X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "I",
+                "consensus": "I",
+                "position": 187,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "I187X",
+                "shortText": "I187X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "C",
+                "consensus": "C",
+                "position": 188,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "C188X",
+                "shortText": "C188X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 189,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S189X",
+                "shortText": "S189X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 190,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "V190X",
+                "shortText": "V190X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 191,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "V191X",
+                "shortText": "V191X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "R",
+                "consensus": "R",
+                "position": 192,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "R192X",
+                "shortText": "R192X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "R",
+                "consensus": "R",
+                "position": 193,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "R193X",
+                "shortText": "R193X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 194,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "A194X",
+                "shortText": "A194X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "F",
+                "consensus": "F",
+                "position": 195,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "F195X",
+                "shortText": "F195X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "P",
+                "consensus": "P",
+                "position": 196,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "P196X",
+                "shortText": "P196X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "H",
+                "consensus": "H",
+                "position": 197,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "H197X",
+                "shortText": "H197X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "C",
+                "consensus": "C",
+                "position": 198,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "C198X",
+                "shortText": "C198X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 199,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L199X",
+                "shortText": "L199X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 200,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "A200X",
+                "shortText": "A200X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "F",
+                "consensus": "F",
+                "position": 201,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "F201X",
+                "shortText": "F201X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 202,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S202X",
+                "shortText": "S202X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "Y",
+                "consensus": "Y",
+                "position": 203,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "Y203X",
+                "shortText": "Y203X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "M",
+                "consensus": "M",
+                "position": 204,
+                "displayAAs": "MV",
+                "AAs": "MV",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "M",
+                  "V"
+                ],
+                "AAChars": [
+                  "M",
+                  "V"
+                ],
+                "triplet": "RTG",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Major"
+                ],
+                "primaryType": "Major",
+                "comments": [
+                  {
+                    "name": "RT204IV",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Major",
+                    "text": "M204V/I cause high-level to resistance to 3TC, FTC, and TBV.",
+                    "triggeredAAs": "V",
+                    "boundMutation": {
+                      "text": "M204V"
+                    },
+                    "highlightText": [
+                      "M204V"
+                    ]
+                  }
+                ],
+                "text": "M204MV",
+                "shortText": "M204MV",
+                "totalReads": 1000,
+                "allAAReads": [
+                  {
+                    "aminoAcid": "M",
+                    "percent": 50.0,
+                    "numReads": 500
+                  },
+                  {
+                    "aminoAcid": "V",
+                    "percent": 50.0,
+                    "numReads": 500
+                  }
+                ]
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "D",
+                "consensus": "D",
+                "position": 205,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "D205X",
+                "shortText": "D205X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "D",
+                "consensus": "D",
+                "position": 206,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "D206X",
+                "shortText": "D206X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 207,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "V207X",
+                "shortText": "V207X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 208,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "V208X",
+                "shortText": "V208X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 209,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L209X",
+                "shortText": "L209X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "G",
+                "consensus": "G",
+                "position": 210,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "G210X",
+                "shortText": "G210X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 211,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "A211X",
+                "shortText": "A211X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "K",
+                "consensus": "K",
+                "position": 212,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "K212X",
+                "shortText": "K212X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 213,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S213X",
+                "shortText": "S213X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 214,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "V214X",
+                "shortText": "V214X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "Q",
+                "consensus": "Q",
+                "position": 215,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "Q215X",
+                "shortText": "Q215X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "H",
+                "consensus": "H",
+                "position": 216,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "H216X",
+                "shortText": "H216X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 217,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L217X",
+                "shortText": "L217X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "E",
+                "consensus": "E",
+                "position": 218,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "E218X",
+                "shortText": "E218X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 219,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S219X",
+                "shortText": "S219X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 220,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L220X",
+                "shortText": "L220X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "F",
+                "consensus": "F",
+                "position": 221,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "F221X",
+                "shortText": "F221X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "T",
+                "consensus": "T",
+                "position": 222,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "T222X",
+                "shortText": "T222X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 223,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "A223X",
+                "shortText": "A223X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 224,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "V224X",
+                "shortText": "V224X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "T",
+                "consensus": "T",
+                "position": 225,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "T225X",
+                "shortText": "T225X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "N",
+                "consensus": "N",
+                "position": 226,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "N226X",
+                "shortText": "N226X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "F",
+                "consensus": "F",
+                "position": 227,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "F227X",
+                "shortText": "F227X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 228,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L228X",
+                "shortText": "L228X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 229,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L229X",
+                "shortText": "L229X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 230,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S230X",
+                "shortText": "S230X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 231,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L231X",
+                "shortText": "L231X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "G",
+                "consensus": "G",
+                "position": 232,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "G232X",
+                "shortText": "G232X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "I",
+                "consensus": "I",
+                "position": 233,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "I233X",
+                "shortText": "I233X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "H",
+                "consensus": "H",
+                "position": 234,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "H234X",
+                "shortText": "H234X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 235,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L235X",
+                "shortText": "L235X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "N",
+                "consensus": "N",
+                "position": 236,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "N236X",
+                "shortText": "N236X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "P",
+                "consensus": "P",
+                "position": 237,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "P237X",
+                "shortText": "P237X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "N",
+                "consensus": "N",
+                "position": 238,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "N238X",
+                "shortText": "N238X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "K",
+                "consensus": "K",
+                "position": 239,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "K239X",
+                "shortText": "K239X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "T",
+                "consensus": "T",
+                "position": 240,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "T240X",
+                "shortText": "T240X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "K",
+                "consensus": "K",
+                "position": 241,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "K241X",
+                "shortText": "K241X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "R",
+                "consensus": "R",
+                "position": 242,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "R242X",
+                "shortText": "R242X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "W",
+                "consensus": "W",
+                "position": 243,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "W243X",
+                "shortText": "W243X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "G",
+                "consensus": "G",
+                "position": 244,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "G244X",
+                "shortText": "G244X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "Y",
+                "consensus": "Y",
+                "position": 245,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "Y245X",
+                "shortText": "Y245X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 246,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "S246X",
+                "shortText": "S246X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 247,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "L247X",
+                "shortText": "L247X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "N",
+                "consensus": "N",
+                "position": 248,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "N248X",
+                "shortText": "N248X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "F",
+                "consensus": "F",
+                "position": 249,
+                "displayAAs": "",
+                "AAs": "",
+                "unusualAAs": "[]",
+                "displayAAChars": [],
+                "AAChars": [],
+                "triplet": "NNN",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": true,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": true,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "F249X",
+                "shortText": "F249X",
+                "totalReads": 0,
+                "allAAReads": []
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "M",
+                "consensus": "M",
+                "position": 250,
+                "displayAAs": "*M",
+                "AAs": "*M",
+                "unusualAAs": "[*]",
+                "displayAAChars": [
+                  "*",
+                  "M"
+                ],
+                "AAChars": [
+                  "*",
+                  "M"
+                ],
+                "triplet": "WWG",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": false,
+                "DRMDrugClass": null,
+                "hasStop": true,
+                "isUnusual": true,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Other"
+                ],
+                "primaryType": "Other",
+                "comments": [],
+                "text": "M250M*",
+                "shortText": "M250M*",
+                "totalReads": 1000,
+                "allAAReads": [
+                  {
+                    "aminoAcid": "*",
+                    "percent": 3.0,
+                    "numReads": 30
+                  },
+                  {
+                    "aminoAcid": "M",
+                    "percent": 97.0,
+                    "numReads": 970
+                  }
+                ]
+              }
+            ],
+            "mutationCount": 3,
+            "unusualMutationCount": 1,
+            "histogram": {
+              "usualSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 2
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 2
+                }
+              ],
+              "usualSitesBy": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 2
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 2
+                }
+              ],
+              "drmSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 2
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 2
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 2
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 2
+                }
+              ],
+              "unusualSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 1
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 1
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 1
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 1
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 1
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                }
+              ],
+              "unusualApobecSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                }
+              ],
+              "unusualNonApobecSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 1
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 1
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 1
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 1
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 1
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                }
+              ],
+              "apobecSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                }
+              ],
+              "apobecDrmSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 0
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                }
+              ],
+              "stopCodonSites": [
+                {
+                  "percentStart": 0.1,
+                  "percentStop": 0.20000000000000004,
+                  "count": 1
+                },
+                {
+                  "percentStart": 0.20000000000000004,
+                  "percentStop": 0.49999999999999994,
+                  "count": 1
+                },
+                {
+                  "percentStart": 0.49999999999999994,
+                  "percentStop": 1.0,
+                  "count": 1
+                },
+                {
+                  "percentStart": 1.0,
+                  "percentStop": 2.0000000000000004,
+                  "count": 1
+                },
+                {
+                  "percentStart": 2.0000000000000004,
+                  "percentStop": 5.0,
+                  "count": 1
+                },
+                {
+                  "percentStart": 5.0,
+                  "percentStop": 10.0,
+                  "count": 0
+                },
+                {
+                  "percentStart": 10.0,
+                  "percentStop": 20.000000000000004,
+                  "count": 0
+                },
+                {
+                  "percentStart": 20.000000000000004,
+                  "percentStop": 0.20000000000000004,
+                  "count": 0
+                }
+              ],
+              "numPositions": 3
+            },
+            "unsequencedRegions": {
+              "gene": {
+                "name": "RT"
+              },
+              "regions": [
+                {
+                  "posStart": 1,
+                  "posEnd": 179,
+                  "size": 179
+                },
+                {
+                  "posStart": 181,
+                  "posEnd": 203,
+                  "size": 23
+                },
+                {
+                  "posStart": 205,
+                  "posEnd": 249,
+                  "size": 45
+                },
+                {
+                  "posStart": 251,
+                  "posEnd": 344,
+                  "size": 94
+                }
+              ],
+              "size": 341
+            }
+          }
+        ],
+        "subtypes": [
+          {
+            "display": "C (0.00%)",
+            "displayWithoutDistance": "C",
+            "subtype": {
+              "indexName": "C",
+              "displayName": "C",
+              "classificationLevel": "SUBTYPE"
+            },
+            "genotype": {
+              "indexName": "C",
+              "displayName": "C",
+              "classificationLevel": "SUBTYPE"
+            },
+            "displaySubtypes": [
+              {
+                "indexName": "C",
+                "displayName": "C",
+                "classificationLevel": "SUBTYPE"
+              }
+            ],
+            "displayGenotypes": [
+              {
+                "indexName": "C",
+                "displayName": "C",
+                "classificationLevel": "SUBTYPE"
+              }
+            ],
+            "firstNA": 669,
+            "lastNA": 881,
+            "distance": 0.0,
+            "distancePcnt": "0.00%",
+            "referenceAccession": "AB014381",
+            "referenceCountry": "Japan",
+            "referenceYear": 1998,
+            "discordanceList": []
+          },
+          {
+            "display": "C (0.00%)",
+            "displayWithoutDistance": "C",
+            "subtype": {
+              "indexName": "C",
+              "displayName": "C",
+              "classificationLevel": "SUBTYPE"
+            },
+            "genotype": {
+              "indexName": "C",
+              "displayName": "C",
+              "classificationLevel": "SUBTYPE"
+            },
+            "displaySubtypes": [
+              {
+                "indexName": "C",
+                "displayName": "C",
+                "classificationLevel": "SUBTYPE"
+              }
+            ],
+            "displayGenotypes": [
+              {
+                "indexName": "C",
+                "displayName": "C",
+                "classificationLevel": "SUBTYPE"
+              }
+            ],
+            "firstNA": 669,
+            "lastNA": 881,
+            "distance": 0.0,
+            "distancePcnt": "0.00%",
+            "referenceAccession": "X04615",
+            "referenceCountry": "Japan",
+            "referenceYear": 1986,
+            "discordanceList": []
+          }
+        ],
+        "bestMatchingSubtype": {
+          "display": "C (0.00%)",
+          "displayWithoutDistance": "C",
+          "firstNA": 669,
+          "lastNA": 881,
+          "distance": 0.0,
+          "distancePcnt": "0.00%",
+          "referenceAccession": "AB014381",
+          "referenceCountry": "Japan",
+          "referenceYear": 1998,
+          "discordanceList": []
+        },
+        "maxMixtureRate": 1.0,
+        "mixtureRate": 0.4444444444444444,
+        "mutations": [
+          {
+            "text": "L180LM"
+          },
+          {
+            "text": "A181X"
+          },
+          {
+            "text": "Q182X"
+          },
+          {
+            "text": "F183X"
+          },
+          {
+            "text": "T184X"
+          },
+          {
+            "text": "S185X"
+          },
+          {
+            "text": "A186X"
+          },
+          {
+            "text": "I187X"
+          },
+          {
+            "text": "C188X"
+          },
+          {
+            "text": "S189X"
+          },
+          {
+            "text": "V190X"
+          },
+          {
+            "text": "V191X"
+          },
+          {
+            "text": "R192X"
+          },
+          {
+            "text": "R193X"
+          },
+          {
+            "text": "A194X"
+          },
+          {
+            "text": "F195X"
+          },
+          {
+            "text": "P196X"
+          },
+          {
+            "text": "H197X"
+          },
+          {
+            "text": "C198X"
+          },
+          {
+            "text": "L199X"
+          },
+          {
+            "text": "A200X"
+          },
+          {
+            "text": "F201X"
+          },
+          {
+            "text": "S202X"
+          },
+          {
+            "text": "Y203X"
+          },
+          {
+            "text": "M204MV"
+          },
+          {
+            "text": "D205X"
+          },
+          {
+            "text": "D206X"
+          },
+          {
+            "text": "V207X"
+          },
+          {
+            "text": "V208X"
+          },
+          {
+            "text": "L209X"
+          },
+          {
+            "text": "G210X"
+          },
+          {
+            "text": "A211X"
+          },
+          {
+            "text": "K212X"
+          },
+          {
+            "text": "S213X"
+          },
+          {
+            "text": "V214X"
+          },
+          {
+            "text": "Q215X"
+          },
+          {
+            "text": "H216X"
+          },
+          {
+            "text": "L217X"
+          },
+          {
+            "text": "E218X"
+          },
+          {
+            "text": "S219X"
+          },
+          {
+            "text": "L220X"
+          },
+          {
+            "text": "F221X"
+          },
+          {
+            "text": "T222X"
+          },
+          {
+            "text": "A223X"
+          },
+          {
+            "text": "V224X"
+          },
+          {
+            "text": "T225X"
+          },
+          {
+            "text": "N226X"
+          },
+          {
+            "text": "F227X"
+          },
+          {
+            "text": "L228X"
+          },
+          {
+            "text": "L229X"
+          },
+          {
+            "text": "S230X"
+          },
+          {
+            "text": "L231X"
+          },
+          {
+            "text": "G232X"
+          },
+          {
+            "text": "I233X"
+          },
+          {
+            "text": "H234X"
+          },
+          {
+            "text": "L235X"
+          },
+          {
+            "text": "N236X"
+          },
+          {
+            "text": "P237X"
+          },
+          {
+            "text": "N238X"
+          },
+          {
+            "text": "K239X"
+          },
+          {
+            "text": "T240X"
+          },
+          {
+            "text": "K241X"
+          },
+          {
+            "text": "R242X"
+          },
+          {
+            "text": "W243X"
+          },
+          {
+            "text": "G244X"
+          },
+          {
+            "text": "Y245X"
+          },
+          {
+            "text": "S246X"
+          },
+          {
+            "text": "L247X"
+          },
+          {
+            "text": "N248X"
+          },
+          {
+            "text": "F249X"
+          },
+          {
+            "text": "M250M*"
+          }
+        ],
+        "mutationCount": 3,
+        "unusualMutationCount": 1,
+        "histogram": {
+          "numPositions": 3
+        },
+        "histogramByCodonReads": {
+          "usualSites": [
+            {
+              "cutoff": 16,
+              "count": 2
+            },
+            {
+              "cutoff": 32,
+              "count": 2
+            }
+          ],
+          "drmSites": [
+            {
+              "cutoff": 16,
+              "count": 2
+            },
+            {
+              "cutoff": 32,
+              "count": 2
+            }
+          ],
+          "unusualSites": [
+            {
+              "cutoff": 16,
+              "count": 1
+            },
+            {
+              "cutoff": 32,
+              "count": 0
+            }
+          ],
+          "unusualApobecSites": [
+            {
+              "cutoff": 16,
+              "count": 0
+            },
+            {
+              "cutoff": 32,
+              "count": 0
+            }
+          ],
+          "unusualNonApobecSites": [
+            {
+              "cutoff": 16,
+              "count": 1
+            },
+            {
+              "cutoff": 32,
+              "count": 0
+            }
+          ],
+          "apobecSites": [
+            {
+              "cutoff": 16,
+              "count": 0
+            },
+            {
+              "cutoff": 32,
+              "count": 0
+            }
+          ],
+          "apobecDrmSites": [
+            {
+              "cutoff": 16,
+              "count": 0
+            },
+            {
+              "cutoff": 32,
+              "count": 0
+            }
+          ],
+          "stopCodonSites": [
+            {
+              "cutoff": 16,
+              "count": 1
+            },
+            {
+              "cutoff": 32,
+              "count": 0
+            }
+          ],
+          "numPositions": 3
+        },
+        "readDepthStats": {
+          "mean": 1000.0,
+          "standardDeviation": 0.0,
+          "min": 1000.0,
+          "max": 1000.0,
+          "n": 3.0,
+          "sum": 3000.0,
+          "values": [
+            1000.0,
+            1000.0,
+            1000.0
+          ],
+          "percentile": 1000.0
+        },
+        "readDepthStatsDRP": {
+          "mean": 1000.0,
+          "standardDeviation": 0.0,
+          "min": 1000.0,
+          "max": 1000.0,
+          "n": 3.0,
+          "sum": 3000.0,
+          "values": [
+            1000.0,
+            1000.0,
+            1000.0
+          ],
+          "percentile": 1000.0
+        },
+        "codonReadsCoverage": [
+          {
+            "gene": {
+              "name": "RT"
+            },
+            "position": 180,
+            "totalReads": 1000,
+            "isTrimmed": false
+          },
+          {
+            "gene": {
+              "name": "RT"
+            },
+            "position": 204,
+            "totalReads": 1000,
+            "isTrimmed": false
+          },
+          {
+            "gene": {
+              "name": "RT"
+            },
+            "position": 250,
+            "totalReads": 1000,
+            "isTrimmed": false
+          }
+        ],
+        "internalJsonCodonReadsCoverage": "[{\"gene\":{\"name\":\"RT\",\"nameWithStrain\":\"HBVRT\"},\"position\":180,\"totalReads\":1000,\"isTrimmed\":false},{\"gene\":{\"name\":\"RT\",\"nameWithStrain\":\"HBVRT\"},\"position\":204,\"totalReads\":1000,\"isTrimmed\":false},{\"gene\":{\"name\":\"RT\",\"nameWithStrain\":\"HBVRT\"},\"position\":250,\"totalReads\":1000,\"isTrimmed\":false}]",
+        "cutoffKeyPoints": [
+          {
+            "mixtureRate": 0.0,
+            "minPrevalence": 1.0,
+            "isAboveMixtureRateThreshold": false,
+            "isBelowMinPrevalenceThreshold": false
+          },
+          {
+            "mixtureRate": 0.1111111111111111,
+            "minPrevalence": 0.5,
+            "isAboveMixtureRateThreshold": false,
+            "isBelowMinPrevalenceThreshold": false
+          },
+          {
+            "mixtureRate": 0.2222222222222222,
+            "minPrevalence": 0.4,
+            "isAboveMixtureRateThreshold": false,
+            "isBelowMinPrevalenceThreshold": false
+          },
+          {
+            "mixtureRate": 0.4444444444444444,
+            "minPrevalence": 0.03,
+            "isAboveMixtureRateThreshold": false,
+            "isBelowMinPrevalenceThreshold": false
+          }
+        ],
+        "assembledConsensus": "MTGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNRTGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNWWG",
+        "assembledUnambiguousConsensus": "CTGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNATGNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNATG",
+        "mutationPrevalences": [
+          {
+            "boundMutation": {
+              "text": "L180LM"
+            },
+            "matched": [
+              {
+                "AA": "M",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "A181X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "Q182X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "F183X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "T184X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S185X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "A186X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "I187X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "C188X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S189X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "V190X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "V191X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "R192X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "R193X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "A194X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "F195X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "P196X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "H197X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "C198X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L199X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "A200X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "F201X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S202X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "Y203X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "M204MV"
+            },
+            "matched": [
+              {
+                "AA": "V",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "D205X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "D206X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "V207X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "V208X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L209X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "G210X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "A211X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "K212X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S213X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "V214X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "Q215X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "H216X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L217X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "E218X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S219X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L220X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "F221X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "T222X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "A223X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "V224X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "T225X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "N226X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "F227X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L228X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L229X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S230X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L231X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "G232X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "I233X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "H234X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L235X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "N236X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "P237X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "N238X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "K239X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "T240X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "K241X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "R242X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "W243X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "G244X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "Y245X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "S246X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "L247X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "N248X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "F249X"
+            },
+            "matched": [
+              {
+                "AA": "",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          },
+          {
+            "boundMutation": {
+              "text": "M250M*"
+            },
+            "matched": [
+              {
+                "AA": "*",
+                "subtypes": []
+              }
+            ],
+            "others": []
+          }
+        ],
+        "drugResistance": [
+          {
+            "version": {
+              "text": "StanfordHBV_0.2",
+              "display": "StanfordHBV 0.2",
+              "family": "StanfordHBV",
+              "version": "0.2",
+              "strain": null,
+              "publishDate": "2024-03-05"
+            },
+            "algorithm": {
+              "text": "StanfordHBV_0.2"
+            },
+            "gene": {
+              "name": "RT"
+            },
+            "drugScores": [
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "drug": {
+                  "name": "ADV"
+                },
+                "SIR": "S",
+                "score": 0.0,
+                "level": 1,
+                "text": "Susceptible",
+                "partialScores": []
+              },
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "drug": {
+                  "name": "ETV"
+                },
+                "SIR": "S",
+                "score": 0.0,
+                "level": 1,
+                "text": "Susceptible",
+                "partialScores": [
+                  {
+                    "mutations": [
+                      {
+                        "text": "L180LM"
+                      }
+                    ],
+                    "score": null
+                  },
+                  {
+                    "mutations": [
+                      {
+                        "text": "M204MV"
+                      }
+                    ],
+                    "score": null
+                  }
+                ]
+              },
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "drug": {
+                  "name": "LMV"
+                },
+                "SIR": "S",
+                "score": 0.0,
+                "level": 1,
+                "text": "Susceptible",
+                "partialScores": [
+                  {
+                    "mutations": [
+                      {
+                        "text": "L180LM"
+                      }
+                    ],
+                    "score": null
+                  },
+                  {
+                    "mutations": [
+                      {
+                        "text": "M204MV"
+                      }
+                    ],
+                    "score": null
+                  }
+                ]
+              },
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "drug": {
+                  "name": "TFV"
+                },
+                "SIR": "S",
+                "score": 0.0,
+                "level": 1,
+                "text": "Susceptible",
+                "partialScores": []
+              }
+            ],
+            "mutationsByTypes": [
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "mutationType": "Major",
+                "mutations": [
+                  {
+                    "text": "L180LM"
+                  },
+                  {
+                    "text": "M204MV"
+                  }
+                ]
+              },
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "mutationType": "Accessory",
+                "mutations": []
+              },
+              {
+                "drugClass": {
+                  "name": "NRTI"
+                },
+                "mutationType": "Uncertain",
+                "mutations": []
+              },
+              {
+                "drugClass": null,
+                "mutationType": "Other",
+                "mutations": [
+                  {
+                    "text": "M250M*"
+                  }
+                ]
+              }
+            ],
+            "commentsByTypes": [
+              {
+                "mutationType": "Major",
+                "commentType": "Major",
+                "comments": [
+                  {
+                    "name": "RT180MIFYR"
+                  },
+                  {
+                    "name": "RT204IV"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "algorithmComparison": [
+          {
+            "drugClass": {
+              "name": "NRTI"
+            },
+            "drugScores": [
+              {
+                "drug": {
+                  "name": "ADV"
+                },
+                "algorithm": "StanfordHBV_0.1",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "No rules were triggered"
+              },
+              {
+                "drug": {
+                  "name": "ETV"
+                },
+                "algorithm": "StanfordHBV_0.1",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "Total score: 0.0\nL180LM (n), M204MV (n)"
+              },
+              {
+                "drug": {
+                  "name": "LMV"
+                },
+                "algorithm": "StanfordHBV_0.1",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "Total score: 0.0\nL180LM (n), M204MV (n)"
+              },
+              {
+                "drug": {
+                  "name": "TFV"
+                },
+                "algorithm": "StanfordHBV_0.1",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "No rules were triggered"
+              },
+              {
+                "drug": {
+                  "name": "ADV"
+                },
+                "algorithm": "StanfordHBV_0.2",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "No rules were triggered"
+              },
+              {
+                "drug": {
+                  "name": "ETV"
+                },
+                "algorithm": "StanfordHBV_0.2",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "Total score: 0.0\nL180LM (n), M204MV (n)"
+              },
+              {
+                "drug": {
+                  "name": "LMV"
+                },
+                "algorithm": "StanfordHBV_0.2",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "Total score: 0.0\nL180LM (n), M204MV (n)"
+              },
+              {
+                "drug": {
+                  "name": "TFV"
+                },
+                "algorithm": "StanfordHBV_0.2",
+                "SIR": "S",
+                "interpretation": "Susceptible",
+                "explanation": "No rules were triggered"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
