@@ -1,0 +1,405 @@
+{
+  "data": {
+    "mutationsAnalysis": {
+      "name": null,
+      "validationResults": [],
+      "allGeneMutations": [
+        {
+          "gene": {
+            "name": "RT"
+          },
+          "mutations": [
+            {
+              "gene": {
+                "name": "RT"
+              },
+              "reference": "L",
+              "consensus": "L",
+              "position": 180,
+              "displayAAs": "M",
+              "AAs": "M",
+              "unusualAAs": "[]",
+              "displayAAChars": [
+                "M"
+              ],
+              "AAChars": [
+                "M"
+              ],
+              "triplet": "",
+              "insertedNAs": "",
+              "isInsertion": false,
+              "isDeletion": false,
+              "isIndel": false,
+              "isAmbiguous": false,
+              "isApobecMutation": false,
+              "isApobecDRM": false,
+              "isUnsequenced": false,
+              "isDRM": true,
+              "DRMDrugClass": {
+                "name": "NRTI"
+              },
+              "hasStop": false,
+              "isUnusual": false,
+              "isSDRM": false,
+              "SDRMDrugClass": null,
+              "TSMDrugClass": null,
+              "types": [
+                "Major"
+              ],
+              "primaryType": "Major",
+              "comments": [
+                {
+                  "name": "RT180MIFYR",
+                  "gene": {
+                    "name": "RT"
+                  },
+                  "drugClass": {
+                    "name": "NRTI"
+                  },
+                  "type": "Major",
+                  "text": "L180MI are 3TC-selected mutations that usually occurs in combination with M204VI. The combination causes high-level resistance to 3TC/FTC and low-level reduced susceptibility to ETV. However, this combination of DRMs greatly increases the risk of emergent high-level ETV resistance. Other less common mutations at this position include L180FYR.",
+                  "triggeredAAs": "M",
+                  "boundMutation": {
+                    "text": "L180M"
+                  },
+                  "highlightText": [
+                    "L180M"
+                  ]
+                }
+              ],
+              "text": "L180M",
+              "shortText": "L180M",
+              "totalReads": null,
+              "allAAReads": null
+            },
+            {
+              "gene": {
+                "name": "RT"
+              },
+              "reference": "M",
+              "consensus": "M",
+              "position": 204,
+              "displayAAs": "V",
+              "AAs": "V",
+              "unusualAAs": "[]",
+              "displayAAChars": [
+                "V"
+              ],
+              "AAChars": [
+                "V"
+              ],
+              "triplet": "",
+              "insertedNAs": "",
+              "isInsertion": false,
+              "isDeletion": false,
+              "isIndel": false,
+              "isAmbiguous": false,
+              "isApobecMutation": false,
+              "isApobecDRM": false,
+              "isUnsequenced": false,
+              "isDRM": true,
+              "DRMDrugClass": {
+                "name": "NRTI"
+              },
+              "hasStop": false,
+              "isUnusual": false,
+              "isSDRM": false,
+              "SDRMDrugClass": null,
+              "TSMDrugClass": null,
+              "types": [
+                "Major"
+              ],
+              "primaryType": "Major",
+              "comments": [
+                {
+                  "name": "RT204IV",
+                  "gene": {
+                    "name": "RT"
+                  },
+                  "drugClass": {
+                    "name": "NRTI"
+                  },
+                  "type": "Major",
+                  "text": "M204V/I cause high-level to resistance to 3TC, FTC, and TBV.",
+                  "triggeredAAs": "V",
+                  "boundMutation": {
+                    "text": "M204V"
+                  },
+                  "highlightText": [
+                    "M204V"
+                  ]
+                }
+              ],
+              "text": "M204V",
+              "shortText": "M204V",
+              "totalReads": null,
+              "allAAReads": null
+            }
+          ]
+        }
+      ],
+      "mutationPrevalences": [
+        {
+          "boundMutation": {
+            "text": "L180M"
+          },
+          "matched": [
+            {
+              "AA": "M",
+              "subtypes": []
+            }
+          ],
+          "others": []
+        },
+        {
+          "boundMutation": {
+            "text": "M204V"
+          },
+          "matched": [
+            {
+              "AA": "V",
+              "subtypes": []
+            }
+          ],
+          "others": []
+        }
+      ],
+      "drugResistance": [
+        {
+          "version": {
+            "text": "StanfordHBV_0.2",
+            "display": "StanfordHBV 0.2",
+            "family": "StanfordHBV",
+            "version": "0.2",
+            "strain": null,
+            "publishDate": "2024-03-05"
+          },
+          "algorithm": {
+            "text": "StanfordHBV_0.2"
+          },
+          "gene": {
+            "name": "RT"
+          },
+          "drugScores": [
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "drug": {
+                "name": "ADV"
+              },
+              "SIR": "S",
+              "score": 0.0,
+              "level": 1,
+              "text": "Susceptible",
+              "partialScores": []
+            },
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "drug": {
+                "name": "ETV"
+              },
+              "SIR": "S",
+              "score": 0.0,
+              "level": 1,
+              "text": "Susceptible",
+              "partialScores": [
+                {
+                  "mutations": [
+                    {
+                      "text": "L180M"
+                    }
+                  ],
+                  "score": null
+                },
+                {
+                  "mutations": [
+                    {
+                      "text": "M204V"
+                    }
+                  ],
+                  "score": null
+                }
+              ]
+            },
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "drug": {
+                "name": "LMV"
+              },
+              "SIR": "S",
+              "score": 0.0,
+              "level": 1,
+              "text": "Susceptible",
+              "partialScores": [
+                {
+                  "mutations": [
+                    {
+                      "text": "L180M"
+                    }
+                  ],
+                  "score": null
+                },
+                {
+                  "mutations": [
+                    {
+                      "text": "M204V"
+                    }
+                  ],
+                  "score": null
+                }
+              ]
+            },
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "drug": {
+                "name": "TFV"
+              },
+              "SIR": "S",
+              "score": 0.0,
+              "level": 1,
+              "text": "Susceptible",
+              "partialScores": []
+            }
+          ],
+          "mutationsByTypes": [
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "mutationType": "Major",
+              "mutations": [
+                {
+                  "text": "L180M"
+                },
+                {
+                  "text": "M204V"
+                }
+              ]
+            },
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "mutationType": "Accessory",
+              "mutations": []
+            },
+            {
+              "drugClass": {
+                "name": "NRTI"
+              },
+              "mutationType": "Uncertain",
+              "mutations": []
+            },
+            {
+              "drugClass": null,
+              "mutationType": "Other",
+              "mutations": []
+            }
+          ],
+          "commentsByTypes": [
+            {
+              "mutationType": "Major",
+              "commentType": "Major",
+              "comments": [
+                {
+                  "name": "RT180MIFYR"
+                },
+                {
+                  "name": "RT204IV"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "algorithmComparison": [
+        {
+          "drugClass": {
+            "name": "NRTI"
+          },
+          "drugScores": [
+            {
+              "drug": {
+                "name": "ADV"
+              },
+              "algorithm": "StanfordHBV_0.1",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "No rules were triggered"
+            },
+            {
+              "drug": {
+                "name": "ETV"
+              },
+              "algorithm": "StanfordHBV_0.1",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "Total score: 0.0\nL180M (n), M204V (n)"
+            },
+            {
+              "drug": {
+                "name": "LMV"
+              },
+              "algorithm": "StanfordHBV_0.1",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "Total score: 0.0\nL180M (n), M204V (n)"
+            },
+            {
+              "drug": {
+                "name": "TFV"
+              },
+              "algorithm": "StanfordHBV_0.1",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "No rules were triggered"
+            },
+            {
+              "drug": {
+                "name": "ADV"
+              },
+              "algorithm": "StanfordHBV_0.2",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "No rules were triggered"
+            },
+            {
+              "drug": {
+                "name": "ETV"
+              },
+              "algorithm": "StanfordHBV_0.2",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "Total score: 0.0\nL180M (n), M204V (n)"
+            },
+            {
+              "drug": {
+                "name": "LMV"
+              },
+              "algorithm": "StanfordHBV_0.2",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "Total score: 0.0\nL180M (n), M204V (n)"
+            },
+            {
+              "drug": {
+                "name": "TFV"
+              },
+              "algorithm": "StanfordHBV_0.2",
+              "SIR": "S",
+              "interpretation": "Susceptible",
+              "explanation": "No rules were triggered"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
