@@ -1,0 +1,715 @@
+{
+  "data": {
+    "genes": [
+      {
+        "nameWithStrain": "HBVRT",
+        "name": "RT",
+        "strain": {
+          "name": "HBV",
+          "display": "Hepatitis B"
+        },
+        "refSequence": "EDWGPCAEHGEHHIRIPRTPSRVTGGVFLVDKNPHNTAESRLVVDFSQFSRGNYRVSWPKFAVPNLQSLTNLLSSNLSWLSLDVSAAFYHLPLHPAAMPHLLVGSSGLSRYVARLSSNSRILNNQHGTMPDLHDYCSRNLYVSLLLLYQTFGRKLHLYSHPIILGFRKIPMGVGLSPFLLAQFTSAICSVVRRAFPHCLAFSYMDDVVLGAKSVQHLESLFTAVTNFLLSLGIHLNPNKTKRWGYSLNFMGYVIGCYGSLPQEHIIQKIKECFRKLPINRPIDWKVCQRIVGLLGFAAPFTQCGYPALMPLYACIQSKQAFTFSPTYKAFLCKQYLNLYPVARQ",
+        "reference": "EDWGPCAEHGEHHIRIPRTPSRVTGGVFLVDKNPHNTAESRLVVDFSQFSRGNYRVSWPKFAVPNLQSLTNLLSSNLSWLSLDVSAAFYHLPLHPAAMPHLLVGSSGLSRYVARLSSNSRILNNQHGTMPDLHDYCSRNLYVSLLLLYQTFGRKLHLYSHPIILGFRKIPMGVGLSPFLLAQFTSAICSVVRRAFPHCLAFSYMDDVVLGAKSVQHLESLFTAVTNFLLSLGIHLNPNKTKRWGYSLNFMGYVIGCYGSLPQEHIIQKIKECFRKLPINRPIDWKVCQRIVGLLGFAAPFTQCGYPALMPLYACIQSKQAFTFSPTYKAFLCKQYLNLYPVARQ",
+        "consensus": "EDWGPCAEHGEHHIRIPRTPSRVTGGVFLVDKNPHNTAESRLVVDFSQFSRGNYRVSWPKFAVPNLQSLTNLLSSNLSWLSLDVSAAFYHLPLHPAAMPHLLVGSSGLSRYVARLSSNSRILNNQHGTMPDLHDYCSRNLYVSLLLLYQTFGRKLHLYSHPIILGFRKIPMGVGLSPFLLAQFTSAICSVVRRAFPHCLAFSYMDDVVLGAKSVQHLESLFTAVTNFLLSLGIHLNPNKTKRWGYSLNFMGYVIGCYGSLPQEHIIQKIKECFRKLPINRPIDWKVCQRIVGLLGFAAPFTQCGYPALMPLYACIQSKQAFTFSPTYKAFLCKQYLNLYPVARQ",
+        "length": 344,
+        "AASize": 344,
+        "NASize": 1032,
+        "drugClasses": [
+          {
+            "name": "NRTI",
+            "fullName": "Nucleoside Reverse Transcriptase Inhibitor",
+            "drugs": [
+              {
+                "name": "ADV",
+                "displayAbbr": "ADV",
+                "fullName": "adefovir",
+                "drugClass": {
+                  "name": "NRTI"
+                }
+              },
+              {
+                "name": "ETV",
+                "displayAbbr": "ETV",
+                "fullName": "entecavir",
+                "drugClass": {
+                  "name": "NRTI"
+                }
+              },
+              {
+                "name": "LMV",
+                "displayAbbr": "3TC",
+                "fullName": "lamivudine",
+                "drugClass": {
+                  "name": "NRTI"
+                }
+              },
+              {
+                "name": "TFV",
+                "displayAbbr": "TFV",
+                "fullName": "tenofovir",
+                "drugClass": {
+                  "name": "NRTI"
+                }
+              }
+            ],
+            "gene": null,
+            "drugResistMutations": [
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 80,
+                "displayAAs": "IV",
+                "AAs": "IV",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "I",
+                  "V"
+                ],
+                "AAChars": [
+                  "I",
+                  "V"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Accessory"
+                ],
+                "primaryType": "Accessory",
+                "comments": [
+                  {
+                    "name": "RT80IV",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Accessory",
+                    "text": "L80VI are accessory 3TC DRMs that arises in patients who have also developed M204VI.",
+                    "triggeredAAs": "IV",
+                    "boundMutation": {
+                      "text": "L80IV"
+                    },
+                    "highlightText": [
+                      "L80IV"
+                    ]
+                  }
+                ],
+                "text": "L80IV",
+                "shortText": "L80IV",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "I",
+                "consensus": "I",
+                "position": 169,
+                "displayAAs": "T",
+                "AAs": "T",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "T"
+                ],
+                "AAChars": [
+                  "T"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Accessory"
+                ],
+                "primaryType": "Accessory",
+                "comments": [
+                  {
+                    "name": "RT169T",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Accessory",
+                    "text": "I169T contributes to high level ETV resistance when it occurs in combination with M204VI + L180I. I169K is an extremely rare mutation at this position.",
+                    "triggeredAAs": "T",
+                    "boundMutation": {
+                      "text": "I169T"
+                    },
+                    "highlightText": [
+                      "I169T"
+                    ]
+                  }
+                ],
+                "text": "I169T",
+                "shortText": "I169T",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "V",
+                "consensus": "V",
+                "position": 173,
+                "displayAAs": "L",
+                "AAs": "L",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "L"
+                ],
+                "AAChars": [
+                  "L"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Accessory"
+                ],
+                "primaryType": "Accessory",
+                "comments": [
+                  {
+                    "name": "RT173L",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Accessory",
+                    "text": "V173L is an accessory 3TC resistance mutation that arises in patients who have also developed viruses with M204VI. In this context it contributes to reduced ETV susceptibility.",
+                    "triggeredAAs": "L",
+                    "boundMutation": {
+                      "text": "V173L"
+                    },
+                    "highlightText": [
+                      "V173L"
+                    ]
+                  }
+                ],
+                "text": "V173L",
+                "shortText": "V173L",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "L",
+                "consensus": "L",
+                "position": 180,
+                "displayAAs": "M",
+                "AAs": "M",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "M"
+                ],
+                "AAChars": [
+                  "M"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Major"
+                ],
+                "primaryType": "Major",
+                "comments": [
+                  {
+                    "name": "RT180MIFYR",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Major",
+                    "text": "L180MI are 3TC-selected mutations that usually occurs in combination with M204VI. The combination causes high-level resistance to 3TC/FTC and low-level reduced susceptibility to ETV. However, this combination of DRMs greatly increases the risk of emergent high-level ETV resistance. Other less common mutations at this position include L180FYR.",
+                    "triggeredAAs": "M",
+                    "boundMutation": {
+                      "text": "L180M"
+                    },
+                    "highlightText": [
+                      "L180M"
+                    ]
+                  }
+                ],
+                "text": "L180M",
+                "shortText": "L180M",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "A",
+                "consensus": "A",
+                "position": 181,
+                "displayAAs": "TV",
+                "AAs": "TV",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "T",
+                  "V"
+                ],
+                "AAChars": [
+                  "T",
+                  "V"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Major"
+                ],
+                "primaryType": "Major",
+                "comments": [
+                  {
+                    "name": "RT181TVSFC",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Major",
+                    "text": "A181VT reduce ADV susceptibility 3-10-fold and are associated with VF. A181T causes a stop codon in the S protein reading frame, potentially allowing for ongoing hepatic replication without accompanying plasma viral load rebound. A181VT also occasionally arises in patients receiving 3TC and reduces susceptibility to this drug as well. It causes little, if any, cross-resistance to TDF and TAF.  A181SGC are uncommon mutations at this position.",
+                    "triggeredAAs": "TV",
+                    "boundMutation": {
+                      "text": "A181TV"
+                    },
+                    "highlightText": [
+                      "A181TV"
+                    ]
+                  }
+                ],
+                "text": "A181TV",
+                "shortText": "A181TV",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "T",
+                "consensus": "T",
+                "position": 184,
+                "displayAAs": "G",
+                "AAs": "G",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "G"
+                ],
+                "AAChars": [
+                  "G"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Accessory"
+                ],
+                "primaryType": "Accessory",
+                "comments": [
+                  {
+                    "name": "RT184GALCFIS",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Accessory",
+                    "text": "T184G contributes to high-level ETV resistance when it occurs in combination of M204VI + L180I. T184ALCFGIS are additional rare mutations at this position.",
+                    "triggeredAAs": "G",
+                    "boundMutation": {
+                      "text": "T184G"
+                    },
+                    "highlightText": [
+                      "T184G"
+                    ]
+                  }
+                ],
+                "text": "T184G",
+                "shortText": "T184G",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "S",
+                "consensus": "S",
+                "position": 202,
+                "displayAAs": "GI",
+                "AAs": "GI",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "G",
+                  "I"
+                ],
+                "AAChars": [
+                  "G",
+                  "I"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Accessory"
+                ],
+                "primaryType": "Accessory",
+                "comments": [
+                  {
+                    "name": "RT202GIN",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Accessory",
+                    "text": "S202I contributes to high-level ETV resistance when it occurs in combination with M204VI + L180I. S202GN are additional mutations at this position.",
+                    "triggeredAAs": "GI",
+                    "boundMutation": {
+                      "text": "S202GI"
+                    },
+                    "highlightText": [
+                      "S202GI"
+                    ]
+                  }
+                ],
+                "text": "S202GI",
+                "shortText": "S202GI",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "M",
+                "consensus": "M",
+                "position": 204,
+                "displayAAs": "IV",
+                "AAs": "IV",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "I",
+                  "V"
+                ],
+                "AAChars": [
+                  "I",
+                  "V"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Major"
+                ],
+                "primaryType": "Major",
+                "comments": [
+                  {
+                    "name": "RT204IV",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Major",
+                    "text": "M204V/I cause high-level to resistance to 3TC, FTC, and TBV.",
+                    "triggeredAAs": "IV",
+                    "boundMutation": {
+                      "text": "M204IV"
+                    },
+                    "highlightText": [
+                      "M204IV"
+                    ]
+                  }
+                ],
+                "text": "M204IV",
+                "shortText": "M204IV",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "N",
+                "consensus": "N",
+                "position": 236,
+                "displayAAs": "T",
+                "AAs": "T",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "T"
+                ],
+                "AAChars": [
+                  "T"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Major"
+                ],
+                "primaryType": "Major",
+                "comments": [
+                  {
+                    "name": "RT236TYV",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Major",
+                    "text": "N236T is selected by ADV and reduces susceptibily to ADV, TDF, and TAF. While this mutation abrogates the antiviral effect of ADV, it appears to have little, if any, impact on the clinical efficacy of TDF and TAF. N236YV are extremely uncommon mutations at this position.",
+                    "triggeredAAs": "T",
+                    "boundMutation": {
+                      "text": "N236T"
+                    },
+                    "highlightText": [
+                      "N236T"
+                    ]
+                  }
+                ],
+                "text": "N236T",
+                "shortText": "N236T",
+                "totalReads": null,
+                "allAAReads": null
+              },
+              {
+                "gene": {
+                  "name": "RT"
+                },
+                "reference": "M",
+                "consensus": "M",
+                "position": 250,
+                "displayAAs": "V",
+                "AAs": "V",
+                "unusualAAs": "[]",
+                "displayAAChars": [
+                  "V"
+                ],
+                "AAChars": [
+                  "V"
+                ],
+                "triplet": "",
+                "insertedNAs": "",
+                "isInsertion": false,
+                "isDeletion": false,
+                "isIndel": false,
+                "isAmbiguous": false,
+                "isApobecMutation": false,
+                "isApobecDRM": false,
+                "isUnsequenced": false,
+                "isDRM": true,
+                "DRMDrugClass": {
+                  "name": "NRTI"
+                },
+                "hasStop": false,
+                "isUnusual": false,
+                "isSDRM": false,
+                "SDRMDrugClass": null,
+                "TSMDrugClass": null,
+                "types": [
+                  "Accessory"
+                ],
+                "primaryType": "Accessory",
+                "comments": [
+                  {
+                    "name": "RT250VQL",
+                    "gene": {
+                      "name": "RT"
+                    },
+                    "drugClass": {
+                      "name": "NRTI"
+                    },
+                    "type": "Accessory",
+                    "text": "M250V contributes to high level ETV resistance when it occurs in combination of M204VI + L180I. M250QL are additional rare mutations at this position.",
+                    "triggeredAAs": "V",
+                    "boundMutation": {
+                      "text": "M250V"
+                    },
+                    "highlightText": [
+                      "M250V"
+                    ]
+                  }
+                ],
+                "text": "M250V",
+                "shortText": "M250V",
+                "totalReads": null,
+                "allAAReads": null
+              }
+            ],
+            "surveilDrugResistMutations": null,
+            "rxSelectedMutations": null,
+            "mutationTypes": [
+              "Major",
+              "Accessory",
+              "Uncertain",
+              "Other"
+            ],
+            "hasDrugResistMutations": true,
+            "hasSurveilDrugResistMutations": false,
+            "hasRxSelectedMutations": false
+          }
+        ],
+        "mutationTypes": [
+          "Other"
+        ]
+      }
+    ]
+  }
+}
