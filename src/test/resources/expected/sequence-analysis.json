@@ -2186,7 +2186,6 @@
               "display": "StanfordHBV 0.2",
               "family": "StanfordHBV",
               "version": "0.2",
-              "strain": null,
               "publishDate": "2024-03-05"
             },
             "algorithm": {
