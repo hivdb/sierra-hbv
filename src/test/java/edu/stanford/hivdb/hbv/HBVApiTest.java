@@ -37,6 +37,12 @@ public class HBVApiTest {
 				.map(codon -> Map.of("codon", codon.getKey(), "reads", codon.getValue())).toList());
 	}
 
+	/** The service does this when it starts, so it must not fail */
+	@Test
+	public void testPreload() {
+		HBV.getInstance().preload();
+	}
+
 	@Test
 	public void testSchema() throws IOException {
 		snapshot.assertSchema("schema.graphqls");

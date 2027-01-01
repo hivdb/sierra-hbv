@@ -52,7 +52,9 @@
                 }
               }
             ],
-            "gene": null,
+            "gene": {
+              "name": "RT"
+            },
             "drugResistMutations": [
               {
                 "gene": {

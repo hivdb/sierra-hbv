@@ -7,8 +7,6 @@
           "name": "HBV",
           "display": "Hepatitis B"
         },
-        "cutoffSuggestionLooserLimit": null,
-        "cutoffSuggestionStricterLimit": null,
         "validationResults": [
           {
             "level": "SEVERE_WARNING",
@@ -4712,7 +4710,6 @@
               "display": "StanfordHBV 0.2",
               "family": "StanfordHBV",
               "version": "0.2",
-              "strain": null,
               "publishDate": "2024-03-05"
             },
             "algorithm": {
